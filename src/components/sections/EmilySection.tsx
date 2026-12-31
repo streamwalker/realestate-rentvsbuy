@@ -57,6 +57,23 @@ export const EmilySection = ({ source = "homepage", compact = false }: Props) =>
               <a href={EMILY.emailHref}><Mail className="h-4 w-4" /> Send a Message</a>
             </Button>
           </div>
+
+          <div className="mt-6 border-t border-cream/20 pt-5">
+            <h3 className="font-serif text-xl font-bold">What could your budget buy in San Antonio?</h3>
+            <p className="mt-2 text-sm text-cream/85">
+              Compare your rent with homes on Emily’s weekly list. Ask her to confirm availability and offer terms before you tour.
+            </p>
+            <div className="mt-3 flex flex-col gap-2">
+              <a className="text-gold font-semibold underline underline-offset-4 py-2" target="_blank" rel="noopener noreferrer"
+                href="https://alamocitydesigns.com/weekly-move-in-ready?utm_source=rentvsbuyhouse.com&utm_medium=referral&utm_campaign=weekly_move_in_ready&utm_content=homes">
+                See Emily’s move-in ready homes ↗
+              </a>
+              <a className="text-cream font-medium underline underline-offset-4 py-2" target="_blank" rel="noopener noreferrer"
+                href="https://alamocitydesigns.com/builder-incentives?utm_source=rentvsbuyhouse.com&utm_medium=referral&utm_campaign=weekly_move_in_ready&utm_content=incentives">
+                Check San Antonio builder incentives ↗
+              </a>
+            </div>
+          </div>
         </div>
 
         <Card className="p-6 md:p-8 bg-cream text-foreground shadow-elegant">
