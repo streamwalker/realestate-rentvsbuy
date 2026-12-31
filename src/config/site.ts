@@ -12,8 +12,8 @@ export const SITE = {
 export const EMILY = {
   name: "Emily Russell",
   title: "Realtor® — San Antonio, TX",
-  phone: "+1 (210) 987-4165",
-  phoneHref: "tel:+12109874165",
+  phone: "(210) 912-0806",
+  phoneHref: "tel:+12109120806",
   email: "emily@streamwalkers.com",
   emailHref: "mailto:emily@streamwalkers.com",
   bio:
